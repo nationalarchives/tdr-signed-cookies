@@ -23,7 +23,7 @@ permissions:
   contents: write
 jobs:
   deploy:
-    uses: nationalarchives/tdr-github-actions/.github/workflows/lambda_deploy.yml@5a96b84cf82bce1371168cc31cb89f88cad86763 # v0.0.53
+    uses: nationalarchives/tdr-github-actions/.github/workflows/lambda_deploy.yml@f309d6765bda2d6320c581fb66563685daf65645 # v0.0.57
     with:
       lambda-name: signed-cookies
       deployment-package: function.zip
