@@ -10,7 +10,7 @@ permissions:
   contents: write
 jobs:
   test:
-    uses: nationalarchives/tdr-github-actions/.github/workflows/tdr_test.yml@5a96b84cf82bce1371168cc31cb89f88cad86763 # v0.0.53
+    uses: nationalarchives/tdr-github-actions/.github/workflows/tdr_test.yml@f309d6765bda2d6320c581fb66563685daf65645 # v0.0.57
     with:
       repo-name: tdr-signed-cookies
       test-command: |
